@@ -1,4 +1,4 @@
-# ThePrae: The Persistent Reconstruction of Absorption Ensembles (Version 1.3.0 - SLRI-Tools)
+# ThePrae: The Persistent Reconstruction of Absorption Ensembles (Version 1.2.3 - SLRI-Tools)
 
 **ThePrae** is a standalone Windows desktop application for automated, reproducible X-ray Absorption Spectroscopy (XAS) preprocessing and phase quantification targeting the XANES energy region. Developed at the Synchrotron Light Research Institute (SLRI), Thailand, it is designed to reduce manual parameter adjustment and streamline batch processing of synchrotron XANES datasets.
 
