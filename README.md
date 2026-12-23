@@ -20,7 +20,7 @@
 
 ### Getting Started & Testing
 
-1. **Download the Software:** Navigate to the [Releases](https://github.com) page to download the latest Windows installer (`SLRI-XAS-Tools-setup-v1.3.0.exe`).
+1. **Download the Software:** Navigate to the [Releases](https://github.com) page to download the latest Windows installer (`SLRI-XAS-Tools-setup-v1.2.3.exe`).
 2. **Read the Documentation:** For installation instructions, workflows, and screenshots, please refer to the **[User Manual (PDF)](./ThePrae%20User%20Manual.pdf)** or visit the **[Documentation Hub](./docs/README.md)**.
 3. **Replicate Benchmark Results:** Download the test dataset package (`ThePrae_runtime_tests.zip`) from the repository or latest Release page to reproduce the normalization, calibration, and LCF benchmark runs.
 
